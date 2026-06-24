@@ -9,31 +9,31 @@
 </head>
 
 <body>
-  <div class="phone">
+  <div class="app">
     <header class="header">
-      <div class="status">9:41</div>
+      <div class="status-bar">9:41</div>
 
       <nav class="nav">
         <h1>KDH.dev</h1>
-        <div class="icons">
-          <span>⌘</span>
-          <span>☰</span>
+        <div class="nav-icons">
+          <a href="#">🐙</a>
+          <button>☰</button>
         </div>
       </nav>
     </header>
 
     <main>
       <section class="hero">
-        <div class="profile-row">
+        <div class="profile">
           <div class="avatar">
             KD
-            <span class="online"></span>
+            <span></span>
           </div>
 
           <div>
             <h2>김도현</h2>
             <strong>Full Stack Developer</strong>
-            <p class="location">⌖ Seoul, Korea</p>
+            <p>⌖ Seoul, Korea</p>
           </div>
         </div>
 
@@ -43,23 +43,14 @@
         </p>
 
         <div class="stats">
-          <div>
-            <b>3+</b>
-            <span>경력</span>
-          </div>
-          <div>
-            <b>24</b>
-            <span>프로젝트</span>
-          </div>
-          <div>
-            <b>98%</b>
-            <span>완료율</span>
-          </div>
+          <div><b>3+</b><span>경력</span></div>
+          <div><b>24</b><span>프로젝트</span></div>
+          <div><b>98%</b><span>완료율</span></div>
         </div>
 
-        <div class="buttons">
+        <div class="hero-buttons">
           <button class="primary">⇩ 이력서 다운로드</button>
-          <button class="outline">✉ 연락하기</button>
+          <button class="secondary">✉ 연락하기</button>
         </div>
       </section>
 
@@ -92,7 +83,7 @@
       </section>
 
       <section class="projects">
-        <div class="section-title">
+        <div class="section-head">
           <h2>프로젝트</h2>
           <a href="#">전체보기 →</a>
         </div>
@@ -130,8 +121,53 @@
           <div class="meta">☆ 312 &nbsp;&nbsp;⌘ 87</div>
         </article>
       </section>
+
+      <section class="guestbook">
+        <div class="guest-title">
+          <h2>방명록</h2>
+          <p>방문해주셔서 감사합니다 😊</p>
+        </div>
+
+        <form id="guestForm" class="message-box">
+          <h3>✎ 메시지 남기기</h3>
+
+          <label for="name">이름</label>
+          <input id="name" type="text" placeholder="이름을 입력하세요" />
+
+          <label for="message">메시지</label>
+          <textarea id="message" placeholder="메시지를 입력하세요"></textarea>
+
+          <div class="form-bottom">
+            <div class="emoji">😊 🎉 👍</div>
+            <button type="submit">✈ 등록</button>
+          </div>
+        </form>
+
+        <div class="recent">
+          <span>최근 방명록</span>
+          <span id="guestCount">총 0개</span>
+        </div>
+
+        <div id="guestList" class="guest-list"></div>
+
+        <button id="moreBtn" class="more-btn">⌄ 방명록 더 보기</button>
+      </section>
     </main>
+
+    <footer class="footer">
+      <div class="footer-icons">
+        <span>🐙</span>
+        <span>✉</span>
+        <span>in</span>
+        <span>🐦</span>
+      </div>
+
+      <p>© 2025 김도현 · Made with ☕</p>
+      <a href="mailto:kdh.dev@gmail.com">kdh.dev@gmail.com</a>
+    </footer>
   </div>
+
+  <script src="./script.js"></script>
 </body>
 
 </html>
